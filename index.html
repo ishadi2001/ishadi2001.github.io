@@ -562,6 +562,9 @@
       .chip-bottom { right: 4px; }
     }
   
+    .work-card.static { cursor: default; }
+    .work-card.static:hover { transform: none; border-color: var(--border); }
+
     /* project image cards */
     a.work-card {
       display: block;
@@ -705,7 +708,7 @@
         </a>
 
         <!-- Card 2 — SnoozeWell -->
-        <a class="work-card reveal" href="https://www.behance.net/ishadigayathma" target="_blank" rel="noopener noreferrer">
+        <div class="work-card static reveal">
           <div class="work-img">
             <img src="snoozewell.jpg" alt="SnoozeWell Health App" style="width:100%;height:100%;object-fit:contain;padding:12px 0;" />
           </div>
@@ -717,10 +720,9 @@
               <span class="tag">Mobile</span>
               <span class="tag">Android</span>
               <span class="tag">Application</span>
-              <span class="tag link-tag">View on Behance ↗</span>
             </div>
           </div>
-        </a>
+        </div>
 
         <!-- Card 3 — Cup of Joe -->
         <a class="work-card reveal" href="https://www.behance.net/gallery/198835393/Coffee-Ordering-Mobile-App" target="_blank" rel="noopener noreferrer">
@@ -754,6 +756,24 @@
               <span class="tag">Figma</span>
               <span class="tag">UI Design</span>
               <span class="tag link-tag">View on Figma ↗</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 5 — Taste Haven -->
+        <a class="work-card reveal" href="https://taste-haven-restaurant.netlify.app" target="_blank" rel="noopener noreferrer">
+          <div class="work-img">
+            <img src="taste-haven.svg" alt="Taste Haven restaurant website" />
+          </div>
+          <div class="work-info">
+            <div class="work-type">Web Design &amp; Development</div>
+            <div class="work-name">Taste Haven Restaurant Website</div>
+            <p class="work-desc">A restaurant website with a hero slider, menu categories, table reservation form and upcoming events.</p>
+            <div class="tags">
+              <span class="tag">Web</span>
+              <span class="tag">Front-end</span>
+              <span class="tag">Restaurant</span>
+              <span class="tag link-tag">Visit live site ↗</span>
             </div>
           </div>
         </a>
